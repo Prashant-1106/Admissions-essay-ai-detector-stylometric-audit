@@ -1,0 +1,6 @@
+{
+  "name": "Admissions Essay AI Detector & Stylometric Audit",
+  "description": "Explainable statistical and linguistic AI detector for admissions essays with sentence-level signal analysis, rhythm/burstiness metrics, ESL bias mitigation, and dataset benchmark case studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
